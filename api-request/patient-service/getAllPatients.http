@@ -1,0 +1,4 @@
+### GET request to Patients
+GET http://localhost:8081/Patient
+
+###
